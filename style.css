@@ -1,0 +1,138 @@
+.biggest {
+    font-size: 2em;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    padding-top: 50px;
+}
+
+body {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Alegreya Sans, sans-serif;
+    font-size: 2em;
+    background-image: url('bg_image.jpg');
+    color: white;
+    background-attachment: fixed;
+    background-size: 75%;
+    flex-wrap: wrap;
+}
+
+.img-text {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+
+.pad {
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.text-flex {
+    padding-top: 200px;
+}
+
+.famous {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    /* ПРОБЛЕМА*/
+}
+
+.famous img {
+    max-width: 300px;
+    height: auto;
+    display: block;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 15px 0;
+    background-color: rgb(71, 71, 71);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    background-color: #6d3200;
+    color: white;
+}
+
+.table {
+    font-size: 1.25em;
+    display: flex;
+    background-color: #6d3200;
+    padding-left: 0px;
+    margin-left: 0px;
+    width: 100%;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    height: 10vh;
+}
+
+main {
+    padding-left: 0%;
+    margin-left: 15%;
+    margin-right: 15%;
+    background-color: white;
+    color: black;
+}
+
+
+#main-list {
+    font-size: 2em;
+    background-color: greenyellow;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    margin-left: 0px;
+    justify-content: center;
+    align-items: center;
+}
+
+#end2 {
+    padding-bottom: 50px;
+}
+
+footer {
+    font-size: 0.5em;
+}
+
+#end {
+    display: flex;
+    justify-content: center;
+    background-image: url('bg.jpg');
+    background-repeat: repeat-x;
+    color: yellow
+}
+
+.songs {
+    padding: 50px;
+    padding-bottom: 100px;
+}
+
+
+/*СДЕЛАТЬ PADDING ТЕКСТУ*/
